@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meta Ads For Coaches & Info-Product Owners – WeScale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #0d0d12;
+      --dark: #13131a;
+      --dark2: #1a1a24;
+      --accent: #1FD98A;
+      --accent-light: #5BF0B0;
+      --white: #ffffff;
+      --grey: rgba(255,255,255,0.65);
+      --grey2: rgba(255,255,255,0.4);
+      --border: rgba(255,255,255,0.12);
+      --font: 'DM Sans', Arial, sans-serif;
+      --max: 860px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      background: var(--black);
+      color: var(--white);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    strong { font-weight: 700; }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .container--wide {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 32px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      letter-spacing: 0.01em;
+    }
+    .btn:hover { background: #14B877; transform: translateY(-1px); }
+    .btn--lg { font-size: 17px; padding: 16px 40px; border-radius: 8px; }
+    .btn--center { display: block; width: fit-content; margin: 0 auto; }
+
+    /* ── IMAGE PLACEHOLDER ── */
+    .img-ph {
+      background: rgba(255,255,255,0.04);
+      border: 2px dashed rgba(255,255,255,0.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.25);
+      font-size: 12px;
+      font-family: var(--font);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 12px;
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0;
+    }
+
+    /* ── PLACEHOLDER NOTE (fill-me) ── */
+    .fill {
+      display:inline-block;
+      background: rgba(245,166,35,0.12);
+      border: 1px solid rgba(245,166,35,0.4);
+      color: #f5a623;
+      font-size: 12px;
+      font-weight:600;
+      letter-spacing:0.02em;
+      text-transform:none;
+      padding: 3px 9px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 1: HERO + FORM
+    ───────────────────────────────────── */
+    #hero {
+      position: relative;
+      overflow: hidden;
+      padding: 40px 0 90px;
+      text-align: center;
+      background:
+        radial-gradient(120% 85% at 50% 125%, rgba(31,217,138,0.55) 0%, rgba(31,217,138,0.14) 40%, transparent 70%),
+        linear-gradient(180deg, #0d0d12 0%, #06170F 55%, #08281C 100%);
+    }
+    #hero .container { position: relative; z-index: 2; }
+
+    /* Animated waving gradient at the bottom of the hero */
+    .hero-waves {
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 100%;
+      height: 150px;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .hero-waves svg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 200%;
+      height: 100%;
+      display: block;
+    }
+    .hero-waves .w1 { animation: waveMove 16s linear infinite; opacity: 0.55; }
+    .hero-waves .w2 { animation: waveMove 11s linear infinite reverse; opacity: 0.38; height: 80%; }
+    .hero-waves .w3 { animation: waveMove 24s linear infinite; opacity: 0.22; height: 65%; }
+    @keyframes waveMove {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-waves .w1, .hero-waves .w2, .hero-waves .w3 { animation: none; }
+    }
+
+    .logo { margin-bottom: 32px; }
+    .brand-mark { display: inline-flex; flex-direction: column; align-items: center; gap: 12px; }
+    .brand-mark .ws-icon { width: 92px; height: 92px; display: block; }
+    .brand-mark .wm { font-weight: 800; letter-spacing: -0.03em; line-height: 1; font-size: 42px; color: #fff; }
+    .brand-mark .wm .scale { color: var(--accent); }
+    #lw-case-studies .brand-mark .ws-icon { width: 58px; height: 58px; }
+    #lw-case-studies .brand-mark .wm { font-size: 32px; }
+
+    /* Honest Brands client logo (recreated wordmark) */
+    .honest-logo { font-family: var(--font); font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; line-height: 1; }
+    .honest-logo .h { color: #ffffff; }
+    .honest-logo .b { color: #F24FB6; }
+
+    .hero-eyebrow {
+      font-size: 14px;
+      color: var(--grey);
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    #hero h1 {
+      font-size: clamp(36px, 6vw, 64px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    #hero .hero-body {
+      font-size: 17px;
+      color: var(--grey);
+      max-width: 640px;
+      margin: 0 auto 32px;
+      line-height: 1.65;
+    }
+
+    .form-intro {
+      font-size: 15px;
+      color: var(--grey);
+      margin-bottom: 20px;
+    }
+
+    /* FORM */
+    .hero-form {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .hero-form input {
+      display: block;
+      width: 100%;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 8px;
+      color: #fff;
+      font-family: var(--font);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .hero-form input::placeholder { color: rgba(255,255,255,0.35); }
+    .hero-form input:focus { border-color: var(--accent); }
+
+    .hero-form .btn--submit {
+      display: block;
+      width: 100%;
+      padding: 18px;
+      background: var(--accent);
+      color: #fff;
+      font-family: var(--font);
+      font-size: 17px;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .hero-form .btn--submit:hover { background: #14B877; }
+
+    /* TRUST BAR */
+    .trust-bar {
+      margin-top: 48px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    .trust-logos-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .brand-badge {
+      width: 72px;
+      height: 40px;
+    }
+
+    .trust-right {
+      text-align: left;
+    }
+
+    .trust-split {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .trust-rating {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .trust-rating .stars { color: #f5a623; letter-spacing: 2px; }
+
+    .trust-platforms {
+      font-size: 14px;
+      color: var(--grey);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .trust-platforms span { color: #fff; font-weight: 600; }
+
+    .trusted-count {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .trusted-count strong { font-size: 26px; }
+
+    .brand-logos-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .brand-logo-ph {
+      height: 36px;
+      width: 120px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 2: MOCKUP + STRATEGY CALL
+    ───────────────────────────────────── */
+    #strategy-intro {
+      background: var(--dark);
+      padding: 64px 0;
+    }
+
+    .more-brands {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .more-brand-ph {
+      height: 30px;
+      width: 140px;
+    }
+
+    .google-mockup-ph {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 9/16;
+      margin: 0 auto 48px;
+    }
+    .google-mockup-img {
+      display: block;
+      width: 100%;
+      max-width: 470px;
+      height: auto;
+      margin: 0 auto 48px;
+    }
+
+    .section-intro-text {
+      text-align: center;
+      font-size: 18px;
+      color: var(--grey);
+      margin-bottom: 0;
+    }
+
+    .section-intro-text strong { color: #fff; }
+
+    /* Strategy section — two columns on desktop */
+    .strategy-row {
+      display: flex;
+      align-items: center;
+      gap: 56px;
+    }
+    .strategy-col-img {
+      flex: 0 0 auto;
+      width: 42%;
+      max-width: 440px;
+    }
+    .strategy-col-img .google-mockup-img { margin: 0; max-width: 100%; }
+    .strategy-col-text { flex: 1; text-align: left; }
+    .strategy-col-text .section-intro-text { text-align: left; margin-bottom: 28px; }
+    .strategy-col-text .check-list { margin-bottom: 32px; }
+    @media (max-width: 760px) {
+      .strategy-row { flex-direction: column; gap: 32px; }
+      .strategy-col-img { width: 100%; max-width: 360px; }
+      .strategy-col-text { text-align: center; }
+      .strategy-col-text .section-intro-text { text-align: center; }
+      .strategy-col-text .check-list li { text-align: left; }
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 3: STRATEGY CALL CHECKLIST
+    ───────────────────────────────────── */
+    #call-checklist {
+      background: var(--dark);
+      padding: 48px 0 64px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      font-size: 16px;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.6;
+    }
+
+    .check-icon {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+      font-size: 13px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 4: PAIN POINTS
+    ───────────────────────────────────── */
+    #pain-points {
+      background: var(--black);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    #pain-points h2 {
+      font-size: clamp(24px, 3vw, 36px);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    #pain-points .section-body {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 600px;
+      margin: 0 auto 12px;
+      line-height: 1.65;
+    }
+
+    #pain-points .section-body2 {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 600px;
+      margin: 0 auto 36px;
+      line-height: 1.65;
+    }
+
+    .x-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      text-align: left;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .x-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 16px;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.5;
+    }
+
+    .x-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      background: #c0392b;
+      color: #fff;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      margin-top: 1px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 5: PHONES IMAGE
+    ───────────────────────────────────── */
+    #phones-section {
+      background: var(--black);
+      padding: 0;
+    }
+
+    .phones-ph {
+      width: 100%;
+      max-width: 100%;
+      aspect-ratio: 16/9;
+      border-radius: 0;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 6: SOMETHING DIFFERENT
+    ───────────────────────────────────── */
+    #something-different {
+      background: var(--dark);
+      padding: 72px 0;
+    }
+
+    .dashboard-ph {
+      width: 100%;
+      aspect-ratio: 4/3;
+      max-width: 600px;
+      margin: 0 auto 48px;
+    }
+    .dashboard-img {
+      display: block;
+      width: 100%;
+      max-width: 330px;
+      height: auto;
+      margin: 0 auto 48px;
+    }
+
+    #something-different h2 {
+      font-size: clamp(22px, 2.5vw, 32px);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    #something-different .section-body {
+      font-size: 16px;
+      color: var(--grey);
+      margin-bottom: 16px;
+      line-height: 1.65;
+    }
+
+    #something-different .brand-list {
+      list-style: disc;
+      padding-left: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    #something-different .brand-list li {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    #something-different .section-body-italic {
+      font-size: 15px;
+      color: var(--grey);
+      font-style: italic;
+      line-height: 1.65;
+      margin-top: 20px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 7: TESTIMONIAL
+    ───────────────────────────────────── */
+    #testimonial-gib {
+      background: var(--black);
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .testi-logo-ph {
+      width: 240px;
+      height: 80px;
+      margin: 0 auto 36px;
+    }
+
+    .testi-quote {
+      font-size: clamp(18px, 2.5vw, 24px);
+      font-weight: 700;
+      color: #fff;
+      max-width: 640px;
+      margin: 0 auto 36px;
+      line-height: 1.4;
+    }
+
+    .testi-person {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .testi-avatar-ph {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+    }
+
+    .testi-name {
+      text-align: left;
+    }
+
+    .testi-name strong {
+      font-size: 22px;
+      font-weight: 800;
+      display: block;
+    }
+
+    .testi-name span {
+      font-size: 16px;
+      color: var(--grey);
+    }
+
+    .testi-video {
+      display: block;
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 9/16;
+      margin: 0 auto 28px;
+      border-radius: 16px;
+      border: 3px solid var(--accent);
+      background: #000;
+      object-fit: cover;
+    }
+
+    /* Testimonial — video left, content right (like the reference) */
+    .testi-row { display: flex; gap: 48px; align-items: center; text-align: left; }
+    .testi-video-col { flex: 0 0 auto; width: 300px; max-width: 38%; }
+    .testi-video-col .testi-video { margin: 0; max-width: 100%; }
+    .testi-content-col { flex: 1; }
+    .big-quote { font-size: clamp(22px, 2.6vw, 34px); font-weight: 800; line-height: 1.3; color: #fff; margin-bottom: 18px; }
+    .who2 { font-size: 18px; margin-bottom: 26px; }
+    .who2 strong { color: #fff; font-weight: 800; }
+    .who2 span { color: var(--grey); }
+    .testi-proof { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+    .ig-shot { width: 360px; max-width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; }
+    .ig-card { background: #000; border: 1px solid var(--border); border-radius: 12px; padding: 16px; width: 330px; max-width: 100%; text-align: left; }
+    .ig-top { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
+    .ig-avatar { width: 56px; height: 56px; border-radius: 50%; flex-shrink: 0; padding: 2px; background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+    .ig-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; border: 2px solid #000; }
+    .ig-handle { font-weight: 700; color: #fff; font-size: 15px; display: flex; align-items: center; gap: 6px; }
+    .ig-verif { color: #3897f0; font-size: 13px; }
+    .ig-stats { font-size: 12px; color: var(--grey); margin-top: 6px; }
+    .ig-stats b { color: #fff; }
+    .ig-bio { font-size: 12.5px; color: rgba(255,255,255,0.85); line-height: 1.55; }
+    .ig-bio strong { color: #fff; }
+    .ig-bio .lnk { color: #4aa3ff; }
+    @media (max-width: 760px) {
+      .testi-row { flex-direction: column; text-align: center; }
+      .testi-video-col { width: 100%; max-width: 300px; }
+      .testi-proof { justify-content: center; }
+      .big-quote { font-size: 24px; }
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 8: OUR PROCESS
+    ───────────────────────────────────── */
+    #our-process {
+      background: var(--black);
+      padding: 64px 0;
+      text-align: center;
+    }
+
+    .google-a-ph {
+      width: 200px;
+      height: 220px;
+      margin: 0 auto 40px;
+    }
+
+    .process-label {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--grey);
+      margin-bottom: 28px;
+    }
+
+    .campaign-structure {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 440px;
+      margin: 0 auto 48px;
+    }
+
+    .campaign-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      border-bottom: none;
+      font-size: 13px;
+      color: #fff;
+      text-align: left;
+    }
+
+    .campaign-item:first-child { border-radius: 8px 8px 0 0; }
+    .campaign-item:last-child { border-radius: 0 0 8px 8px; border-bottom: 1px solid var(--border); }
+
+    .campaign-icon {
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .campaign-item .ci-title { font-weight: 700; font-size: 12px; }
+    .campaign-item .ci-sub { font-size: 11px; color: var(--grey2); }
+
+    #our-process h2 {
+      font-size: clamp(20px, 2.5vw, 28px);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    #our-process .section-body {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 580px;
+      margin: 0 auto;
+      line-height: 1.65;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 9: FUNNELS
+    ───────────────────────────────────── */
+    #funnels {
+      background: var(--dark);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    .funnel-intro {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 720px;
+      margin: 0 auto 40px;
+      line-height: 1.65;
+    }
+
+    .before-after-ph {
+      width: 100%;
+      max-width: 700px;
+      aspect-ratio: 4/3;
+      margin: 0 auto 40px;
+    }
+
+    #funnels h2 {
+      font-size: clamp(20px, 2.5vw, 30px);
+      font-weight: 800;
+      margin-bottom: 16px;
+      max-width: 620px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #funnels .section-body {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 640px;
+      margin: 0 auto 36px;
+      line-height: 1.65;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 10: OUTCOME CARDS
+    ───────────────────────────────────── */
+    #outcome-cards {
+      background: var(--black);
+      padding: 72px 0;
+    }
+
+    .outcome-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .outcome-card {
+      background: linear-gradient(160deg, #112A21 0%, #13131a 100%);
+      border: 1.5px solid rgba(31,217,138,0.35);
+      border-radius: 16px;
+      padding: 0 0 28px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .outcome-card-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      border-radius: 10px 10px 0 0;
+      margin-bottom: 20px;
+    }
+    .outcome-card-img.is-real {
+      aspect-ratio: auto;
+      height: auto;
+      width: 100%;
+      background: transparent;
+      display: block;
+      padding: 16px 16px 0;
+    }
+    .outcome-card-img.is-cover { object-fit: cover; }
+
+    .outcome-card h3 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 12px;
+      padding: 0 20px;
+    }
+
+    .outcome-card h3 span { color: var(--accent-light); }
+
+    .outcome-card p {
+      font-size: 15px;
+      color: var(--grey);
+      line-height: 1.6;
+      padding: 0 24px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 11: WINNING BRANDS
+    ───────────────────────────────────── */
+    #winning-brands {
+      background: var(--dark);
+      padding: 72px 0;
+    }
+
+    #winning-brands h2 {
+      font-size: clamp(22px, 3vw, 34px);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .brand-result-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+    }
+
+    .brand-result {
+      background: var(--black);
+      overflow: hidden;
+    }
+
+    .brand-result-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+    }
+
+    .brand-result-info {
+      padding: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .brand-result-info .brand-name {
+      font-size: 12px;
+      color: var(--grey2);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .brand-result-info .brand-result-text {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .brand-quote-block {
+      background: var(--black);
+      padding: 40px 32px;
+      text-align: center;
+      grid-column: 1 / -1;
+    }
+
+    .brand-quote-block blockquote {
+      font-size: clamp(16px, 2vw, 20px);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.5;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    /* Results gallery — Ads Manager / Hyros prints */
+    .results-sub {
+      text-align: center;
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 620px;
+      margin: -32px auto 36px;
+      line-height: 1.6;
+    }
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .result-shot { position: relative; display: block; border-radius: 12px; overflow: hidden; }
+    .result-shot img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 12px; }
+    .result-empty { display: none; }
+    .result-shot.empty { min-height: 210px; border: 2px dashed var(--border); border-radius: 12px; }
+    .result-shot.empty img { display: none; }
+    .result-shot.empty .result-empty {
+      display: flex; position: absolute; inset: 0;
+      align-items: center; justify-content: center; text-align: center;
+      padding: 20px; color: var(--grey2); font-size: 13px; letter-spacing: 0.03em; line-height: 1.5;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 12: BENEFITS
+    ───────────────────────────────────── */
+    #benefits {
+      background: var(--black);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    .benefits-trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .benefit-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .benefit-card {
+      background: linear-gradient(160deg, #112A21 0%, #13131a 100%);
+      border: 1.5px solid rgba(31,217,138,0.35);
+      border-radius: 16px;
+      padding: 0 0 28px;
+      overflow: hidden;
+    }
+
+    .benefit-card-top {
+      width: 100%;
+      height: 100px;
+      background: linear-gradient(135deg, #0C3D2C 0%, #112A21 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .benefit-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      padding: 0 20px;
+    }
+
+    .benefit-card p {
+      font-size: 14px;
+      color: var(--grey);
+      line-height: 1.65;
+      padding: 0 20px;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 13: CASE STUDIES (screenshots)
+    ───────────────────────────────────── */
+    #case-studies {
+      background: var(--dark);
+      padding: 72px 0;
+    }
+
+    .case-study-block {
+      margin-bottom: 64px;
+      padding-bottom: 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-study-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .case-tag {
+      display: inline-block;
+      background: rgba(31,217,138,0.2);
+      border: 1px solid rgba(31,217,138,0.4);
+      color: var(--accent-light);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+
+    .case-metrics-ph {
+      width: 100%;
+      max-width: 540px;
+      aspect-ratio: 3/4;
+      margin: 0 auto 32px;
+    }
+
+    .case-study-block h2 {
+      font-size: clamp(20px, 2.5vw, 28px);
+      font-weight: 800;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .summary-heading {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--accent-light);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .case-body {
+      font-size: 15px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.65;
+      text-align: center;
+      margin-bottom: 20px;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .case-body strong { color: #fff; }
+
+    .highlights-heading {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--accent-light);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .arrow-list {
+      list-style: none;
+      max-width: 560px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .arrow-list li {
+      display: flex;
+      gap: 12px;
+      font-size: 15px;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.5;
+    }
+
+    .arrow-list li::before {
+      content: '→';
+      color: var(--accent-light);
+      flex-shrink: 0;
+      font-weight: 700;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 14: CASE STUDIES (deep dives)
+    ───────────────────────────────────── */
+    #lw-case-studies {
+      background: var(--black);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    .lw-logo-large {
+      font-size: 48px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .lw-logo-large span { font-weight: 400; }
+
+    #lw-case-studies h2 {
+      font-size: clamp(28px, 3vw, 40px);
+      font-weight: 800;
+      margin-bottom: 56px;
+    }
+
+    .lw-case-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .lw-case-card {
+      background: var(--dark);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      text-align: left;
+    }
+
+    .lw-case-card-img {
+      width: 100%;
+      aspect-ratio: 16/9;
+    }
+
+    .lw-case-card-body {
+      padding: 28px;
+    }
+
+    .lw-case-card-body h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .lw-case-card-body .lw-sub {
+      font-size: 14px;
+      color: var(--grey);
+      margin-bottom: 24px;
+    }
+
+    .psr-block {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .psr-item h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .psr-item p {
+      font-size: 14px;
+      color: var(--grey);
+      line-height: 1.6;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 15: BEST CHANNEL
+    ───────────────────────────────────── */
+    #best-channel {
+      background: var(--dark);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    #best-channel h2 {
+      font-size: clamp(22px, 2.5vw, 32px);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    #best-channel h2 span { color: var(--accent-light); }
+
+    #best-channel .section-body {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.65;
+    }
+
+    .channel-comparison-ph {
+      width: 100%;
+      max-width: 620px;
+      aspect-ratio: 4/3;
+      margin: 0 auto;
+    }
+
+    /* ─────────────────────────────────────
+       SECTION 16: TESTIMONIAL (VIDEO)
+    ───────────────────────────────────── */
+    #testimonial-wicked {
+      background: var(--black);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    .video-testimonial-ph {
+      width: 100%;
+      max-width: 640px;
+      aspect-ratio: 16/9;
+      margin: 0 auto 40px;
+    }
+
+    .wicked-quote {
+      font-size: clamp(15px, 1.8vw, 18px);
+      color: rgba(255,255,255,0.85);
+      font-style: italic;
+      max-width: 680px;
+      margin: 0 auto 20px;
+      line-height: 1.7;
+    }
+
+    .wicked-author {
+      font-size: 15px;
+      color: var(--grey);
+    }
+
+    .wicked-author strong { color: #fff; }
+
+    /* ─────────────────────────────────────
+       SECTION 17: FAQ
+    ───────────────────────────────────── */
+    #faq {
+      background: var(--dark);
+      padding: 72px 0;
+    }
+
+    #faq h2 {
+      font-size: clamp(24px, 3vw, 36px);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .faq-list {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .faq-item {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-item:last-child { border-bottom: 1px solid var(--border); }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: #fff;
+      font-family: var(--font);
+      font-size: 16px;
+      font-weight: 700;
+      text-align: left;
+      padding: 20px 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .faq-chevron {
+      font-size: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .faq-answer {
+      display: none;
+      font-size: 15px;
+      color: var(--grey);
+      line-height: 1.65;
+      padding-bottom: 20px;
+    }
+
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+
+    /* ─────────────────────────────────────
+       SECTION 18: FINAL CTA
+    ───────────────────────────────────── */
+    #final-cta {
+      background: var(--black);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    /* ─────────────────────────────────────
+       FOOTER
+    ───────────────────────────────────── */
+    #footer {
+      background: var(--black);
+      padding: 40px 0;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-disclaimer {
+      font-size: 12px;
+      color: var(--grey2);
+      max-width: 660px;
+      margin: 0 auto 20px;
+      line-height: 1.7;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: var(--grey2);
+    }
+
+    /* ─────────────────────────────────────
+       RESPONSIVE
+    ───────────────────────────────────── */
+    @media (max-width: 700px) {
+      .outcome-grid,
+      .brand-result-grid,
+      .benefit-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-quote-block { grid-column: 1; }
+
+      .trust-split { gap: 24px; }
+
+      .benefit-card-top { height: 80px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     SECTION 1: HERO + FORM
+═══════════════════════════════════════ -->
+<section id="hero">
+  <div class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <span class="brand-mark">
+        <svg class="ws-icon" viewBox="0 0 116 116" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="weScale logo">
+          <defs><linearGradient id="wsg1" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#3DF0A8"/><stop offset="1" stop-color="#13C487"/></linearGradient></defs>
+          <g transform="translate(14,6) skewX(-13)" fill="url(#wsg1)">
+            <rect x="6" y="64" width="13" height="40" rx="1.5"/>
+            <rect x="27" y="44" width="13" height="60" rx="1.5"/>
+            <rect x="48" y="26" width="13" height="78" rx="1.5"/>
+            <rect x="69" y="22" width="14" height="82" rx="1.5"/>
+            <path d="M76 -6 L93 17 L80 17 L80 24 L72 24 L72 17 L59 17 Z"/>
+          </g>
+        </svg>
+        <span class="wm"><span class="we">we</span><span class="scale">Scale</span></span>
+      </span>
+    </div>
+
+    <!-- Headline -->
+    <p class="hero-eyebrow">Coaches & Info-Product Owners:</p>
+    <h1>Turn Cold Meta<br>Traffic Into Booked<br>Sales Calls —<br>Every Week.</h1>
+
+    <p class="hero-body">
+      Discover the system that fills calendars with qualified, ready-to-buy calls for coaches and info-product owners — using webinars, VSLs, and direct-to-application funnels. Not more leads. Booked calls with people ready to buy.
+    </p>
+
+    <!-- Form -->
+    <p class="form-intro">Fill out the fields below to book a free Booked-Call Audit:</p>
+    <div class="hero-form" id="form">
+      <input type="text" placeholder="First Name">
+      <input type="email" placeholder="Email">
+      <input type="tel" placeholder="Phone Number">
+      <input type="url" placeholder="Website / Instagram">
+      <button class="btn--submit">Schedule My Free Strategy Session</button>
+    </div>
+
+    <!-- Trust bar -->
+    <div class="trust-bar">
+      <div class="trust-split">
+        <div>
+          <div class="trust-logos-row" style="justify-content:flex-start; margin-bottom:10px;">
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+          </div>
+          <div class="trusted-count">Trusted by <strong>[#]+</strong> coaches & info brands</div>
+        </div>
+        <div class="trust-right">
+          <div class="trust-rating">Excellent <span class="stars">★★★★★</span></div>
+          <div class="trust-platforms"><span>[★ Trustpilot]</span> | <span>[Google Reviews]</span></div>
+        </div>
+      </div>
+
+      <div class="brand-logos-strip">
+        <div class="brand-logo-ph" style="display:flex;align-items:center;justify-content:center;"><span class="honest-logo" style="font-size:19px;"><span class="h">Honest</span><span class="b">Brands</span></span></div>
+        <div class="img-ph brand-logo-ph">Enzo Sanches</div>
+        <div class="img-ph brand-logo-ph">[Client]</div>
+        <div class="img-ph brand-logo-ph">[Client]</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Animated waving gradient -->
+  <div class="hero-waves" aria-hidden="true">
+    <svg class="w3" viewBox="0 0 2880 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="wg3" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#5BF0B0"/>
+          <stop offset="100%" stop-color="#14B877"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#wg3)" d="M0,110 C360,40 1080,180 1440,110 C1800,40 2520,180 2880,110 L2880,200 L0,200 Z"/>
+    </svg>
+    <svg class="w2" viewBox="0 0 2880 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="wg2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1FD98A"/>
+          <stop offset="100%" stop-color="#0E7A55"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#wg2)" d="M0,100 C360,30 1080,170 1440,100 C1800,30 2520,170 2880,100 L2880,200 L0,200 Z"/>
+    </svg>
+    <svg class="w1" viewBox="0 0 2880 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="wg1" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1FD98A"/>
+          <stop offset="100%" stop-color="#0C3D2C"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#wg1)" d="M0,120 C360,60 1080,180 1440,120 C1800,60 2520,180 2880,120 L2880,200 L0,200 Z"/>
+    </svg>
+  </div>
+
+</section>
+
+<hr class="divider">
+
+<!-- ═══════════════════════════════════════
+     SECTION 2: MOCKUP + STRATEGY CALL
+═══════════════════════════════════════ -->
+<section id="strategy-intro">
+  <div class="container--wide">
+    <div class="strategy-row">
+
+      <div class="strategy-col-img">
+        <img class="google-mockup-img" src="Landing%20page/Image%202.png" alt="weScale VSL funnel — booked calls and new payments on mobile">
+      </div>
+
+      <div class="strategy-col-text">
+        <p class="section-intro-text">
+          In this exclusive 1-on-1 Strategy Call, <strong>we will go through:</strong>
+        </p>
+
+        <ul class="check-list">
+          <li>
+            <div class="check-icon">✓</div>
+            <div>A diagnosis of your current Meta ads and booking system to identify exactly what's keeping qualified calls off your calendar and how to <strong>fill it</strong></div>
+          </li>
+          <li>
+            <div class="check-icon">✓</div>
+            <div>The strategies we run for coaches & info brands that <strong>apply directly to your offer and market</strong> (creative, webinar/VSL funnels, applications, and offers)</div>
+          </li>
+          <li>
+            <div class="check-icon">✓</div>
+            <div>The next steps for our team to install everything that <strong>lowers your cost-per-booked-call and lets you scale spend profitably</strong> (based on our work with coaching & info brands and a US brand operating at ~$400k/month)</div>
+          </li>
+        </ul>
+
+        <a href="#form" class="btn btn--lg">Schedule My Free Strategy Session</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 4: PAIN POINTS
+═══════════════════════════════════════ -->
+<section id="pain-points">
+  <div class="container">
+    <h2>Coach / Info-Product Owner:</h2>
+    <p class="section-body">
+      You sell a high-ticket offer through a webinar, VSL, or application funnel, and you run Meta ads to get clients…
+    </p>
+    <p class="section-body2">
+      But you know it could be working far better — especially with cold traffic — because of the following:
+    </p>
+
+    <ul class="x-list">
+      <li><div class="x-icon">✕</div><div>Agencies and media buyers chasing cheap leads that never book a call</div></li>
+      <li><div class="x-icon">✕</div><div>Ad spend burning on people who already follow you — the 3% who'd buy anyway</div></li>
+      <li><div class="x-icon">✕</div><div>No clarity on which leads actually turn into qualified calls</div></li>
+      <li><div class="x-icon">✕</div><div>A full pipeline of "leads" but an empty calendar</div></li>
+      <li><div class="x-icon">✕</div><div>Can't scale spend without your cost-per-call falling apart</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 6: SOMETHING DIFFERENT
+═══════════════════════════════════════ -->
+<section id="something-different">
+  <div class="container">
+
+    <img class="dashboard-img" src="Landing%20page/Image%203.png" alt="Meta Ads Manager dashboard and Google Calendar — booked calls and ad spend">
+
+    <h2>We've seen all of that — and built something different:</h2>
+
+    <p class="section-body">
+      After running acquisition for coaches, consultants, and info-product owners — including […]
+    </p>
+
+    <ul class="brand-list">
+      <li>Honest FBA — a US brand operating at ~$400k/month (our team is a business partner)</li>
+      <li>Enzo Sanches — postgraduate law exam programs</li>
+      <li>[Client] — [niche / one-line result]</li>
+    </ul>
+
+    <p class="section-body">
+      […] we've mapped the exact process for turning cold Meta traffic into booked, qualified calls.
+    </p>
+
+    <p class="section-body">
+      In your free Strategy Session, you'll discover how to outperform your current results (and your competitors') with more booked calls, a lower cost-per-call, and ever-scaling cold-traffic campaigns built for new-client acquisition.
+    </p>
+
+    <p class="section-body-italic">
+      The Strategy Session is a free 30-minute Zoom call with our founder, where we diagnose your current funnel, show you exactly what's leaking, and share the system we run for our clients to fill calendars with qualified buyers.
+    </p>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 7: TESTIMONIAL — ALEX / HONEST FBA
+═══════════════════════════════════════ -->
+<section id="testimonial-gib">
+  <div class="container--wide">
+    <div class="testi-row">
+
+      <div class="testi-video-col">
+        <div class="testi-video" style="aspect-ratio:unset; padding:0; overflow:hidden;">
+          <div style="padding:177.78% 0 0 0; position:relative;">
+            <iframe src="https://player.vimeo.com/video/1199585376?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="testimonial Alex - HonestFBA"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-content-col">
+        <p class="big-quote">"He's really been instrumental in helping us achieve some record months. It's good to have somebody I can trust on the media buying side."</p>
+        <p class="who2"><strong>Alex Birch</strong> <span>– Founder of Honest Brands</span></p>
+
+        <div class="testi-proof">
+          <img class="ig-shot" src="Landing%20page/Alex.png" alt="Alex Birch — @the_alex_db on Instagram, 78.4K followers, Honest Brands">
+
+          <span class="honest-logo" style="font-size:30px;"><span class="h">Honest</span><span class="b">Brands</span></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 8: OUR PROCESS
+═══════════════════════════════════════ -->
+<section id="our-process">
+  <div class="container">
+
+    <p class="process-label">Our Process — The Booked-Call Engine:</p>
+
+    <div class="campaign-structure">
+      <div class="campaign-item">
+        <div class="campaign-icon">📣</div>
+        <div>
+          <div class="ci-title">WESCALE — META CREATIVE</div>
+          <div class="ci-sub">COLD TRAFFIC — SELLS TO THE 97%</div>
+        </div>
+      </div>
+      <div class="campaign-item">
+        <div class="campaign-icon">🎥</div>
+        <div>
+          <div class="ci-title">WESCALE — WEBINAR FUNNEL</div>
+          <div class="ci-sub">COLD → EDUCATED, QUALIFIED LEAD</div>
+        </div>
+      </div>
+      <div class="campaign-item">
+        <div class="campaign-icon">▶</div>
+        <div>
+          <div class="ci-title">WESCALE — VSL → APPLICATION</div>
+          <div class="ci-sub">DIRECT-TO-APPLICATION FUNNEL</div>
+        </div>
+      </div>
+      <div class="campaign-item">
+        <div class="campaign-icon">📅</div>
+        <div>
+          <div class="ci-title">WESCALE — BOOKING SYSTEM</div>
+          <div class="ci-sub">NURTURE, REMINDERS, LEAD SCORING</div>
+        </div>
+      </div>
+      <div class="campaign-item">
+        <div class="campaign-icon">🤝</div>
+        <div>
+          <div class="ci-title">WESCALE — SALES</div>
+          <div class="ci-sub">CALLS THAT SHOW UP & CLOSE</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>We Build the Right System to Fill Your Calendar With Qualified Calls</h2>
+    <p class="section-body">
+      Beyond boosting posts and retargeting your warm followers, we run cold-traffic acquisition that brings in brand-new buyers — every day.
+    </p>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 9: HIGH-PERFORMING FUNNELS
+═══════════════════════════════════════ -->
+<section id="funnels">
+  <div class="container">
+
+    <p class="funnel-intro">
+      Once the foundation is built, we use cold Meta traffic, your webinar or VSL, and a tight application step to create new demand for your offer — at scale. By driving more qualified people into your funnel faster, you fill your calendar and outpace competitors.
+    </p>
+
+    <div class="img-ph before-after-ph">Before / After — generic opt-in → high-converting webinar/VSL + application</div>
+
+    <h2>We Build High-Performing Funnels That Turn Cold Traffic Into Booked Calls</h2>
+    <p class="section-body">
+      With experience testing hundreds of pages, hooks, and offers for coaches and info businesses, we know what converts cold traffic. We build funnels that book more qualified calls and raise your show-up rate.
+    </p>
+
+    <a href="#form" class="btn btn--center">Schedule My Free Strategy Session</a>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 10: OUTCOME CARDS
+═══════════════════════════════════════ -->
+<section id="outcome-cards">
+  <div class="container--wide">
+    <div class="outcome-grid">
+
+      <div class="outcome-card">
+        <img class="outcome-card-img is-real" src="Landing%20page/Image%205%20trim.png" alt="Google Calendar full of booked calls — 47 calls booked, CPB down 68%">
+        <h3><span>Book More</span><br>Qualified Calls</h3>
+        <p>Fill your calendar with <strong>first-time, ready-to-buy prospects</strong> at a better cost per booked call.</p>
+      </div>
+
+      <div class="outcome-card">
+        <img class="outcome-card-img is-real" src="Landing%20page/Image%207%20trim.png" alt="Happy client — cost-per-call going down, calls and ROAS going up">
+        <h3><span>Lower</span> Your<br>Cost-Per-Call</h3>
+        <p>See an immediate increase in booked calls and ROAS from your campaigns.</p>
+      </div>
+
+      <div class="outcome-card">
+        <img class="outcome-card-img is-real" src="Landing%20page/Image%20cpa2%20trim.png" alt="CPA down 27%" style="max-width:52%; margin:0 auto 30px; padding-top:30px;">
+        <h3>Creative that<br><span>prints Money</span></h3>
+        <p>This is our unfair advantage. The right <strong>creative strategy</strong> is what crushes your CPA and cost-per-call, pulls in higher-quality buyers, and turns cold strangers into booked calls — while everyone else just tweaks budgets and hopes.</p>
+      </div>
+
+      <div class="outcome-card">
+        <svg class="outcome-card-img is-real" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" font-family="DM Sans, Arial, sans-serif" role="img" aria-label="Net revenue and cash collected climbing, +$420k" style="max-width:82%; margin:0 auto 26px; padding-top:26px;">
+          <defs>
+            <filter id="revsh" x="-20%" y="-20%" width="140%" height="150%">
+              <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.30"/>
+            </filter>
+          </defs>
+          <rect x="186" y="2" width="68" height="68" rx="18" fill="#FF5A1F" filter="url(#revsh)"/>
+          <g transform="translate(194,22) scale(0.245)" fill="none" stroke="#fff" stroke-width="38" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 22 L46 60"/>
+            <path d="M86 22 L112 92 L190 22"/>
+          </g>
+          <rect x="34" y="96" width="372" height="214" rx="22" fill="#ffffff" filter="url(#revsh)"/>
+          <circle cx="74" cy="142" r="19" fill="#21C16B"/>
+          <text x="74" y="150" font-size="23" fill="#fff" text-anchor="middle" font-weight="800">$</text>
+          <text x="104" y="153" font-size="36" font-weight="800" fill="#0d0d12">+$420k</text>
+          <text x="300" y="132" font-size="15" font-weight="700" fill="#21C16B">▲ 38%</text>
+          <line x1="58" y1="176" x2="382" y2="176" stroke="#ececec" stroke-width="2"/>
+          <text x="58" y="202" font-size="16.5" fill="#6b6b6b" font-weight="600">Net Revenue &amp; Cash Collected</text>
+          <polyline points="64,288 128,262 178,274 248,232 312,246 372,206" fill="none" stroke="#21C16B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#21C16B"><circle cx="64" cy="288" r="5"/><circle cx="128" cy="262" r="5"/><circle cx="178" cy="274" r="5"/><circle cx="248" cy="232" r="5"/><circle cx="312" cy="246" r="5"/></g>
+          <path d="M360 220 L378 200" stroke="#21C16B" stroke-width="7" stroke-linecap="round"/>
+          <path d="M372 206 l-16 2 l9 8 z" fill="#21C16B"/>
+        </svg>
+        <h3>Grow Your <span>Net Revenue<br>& Cash Collected</span></h3>
+        <p>We don't chase vanity metrics. Our entire focus is the number that actually hits your bank account — <strong>more net revenue and more cash collected, month after month.</strong> Booked calls are the engine; your growing cash is the result.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 11: WINNING BRANDS
+═══════════════════════════════════════ -->
+<section id="winning-brands">
+  <div class="container--wide">
+    <h2>Coaches & Info Brands Growing With WeScale</h2>
+    <p class="results-sub">Real numbers straight from our Meta Ads Manager and Hyros.</p>
+
+    <div class="results-grid">
+      <div class="result-shot"><img src="Results/result-1.png" alt="Ads Manager / Hyros result" onerror="this.parentElement.classList.add('empty')"><span class="result-empty">Drop &ldquo;result-1.png&rdquo;<br>(Ads Manager / Hyros print)</span></div>
+      <div class="result-shot"><img src="Results/result-2.png" alt="Ads Manager / Hyros result" onerror="this.parentElement.classList.add('empty')"><span class="result-empty">Drop &ldquo;result-2.png&rdquo;<br>(Ads Manager / Hyros print)</span></div>
+      <div class="result-shot"><img src="Results/result-3.png" alt="Ads Manager / Hyros result" onerror="this.parentElement.classList.add('empty')"><span class="result-empty">Drop &ldquo;result-3.png&rdquo;<br>(Ads Manager / Hyros print)</span></div>
+      <div class="result-shot"><img src="Results/result-4.png" alt="Ads Manager / Hyros result" onerror="this.parentElement.classList.add('empty')"><span class="result-empty">Drop &ldquo;result-4.png&rdquo;<br>(Ads Manager / Hyros print)</span></div>
+      <div class="result-shot"><img src="Results/result-5.png" alt="Ads Manager / Hyros result" onerror="this.parentElement.classList.add('empty')"><span class="result-empty">Drop &ldquo;result-5.png&rdquo;<br>(Ads Manager / Hyros print)</span></div>
+      <div class="result-shot"><img src="Results/result-6.png" alt="Ads Manager / Hyros result" onerror="this.parentElement.classList.add('empty')"><span class="result-empty">Drop &ldquo;result-6.png&rdquo;<br>(Ads Manager / Hyros print)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 12: BENEFITS
+═══════════════════════════════════════ -->
+<section id="benefits">
+  <div class="container--wide">
+
+    <div class="benefits-trust" style="margin-bottom:40px;">
+      <div class="trust-logos-row">
+        <div class="img-ph brand-badge">Logo</div>
+        <div class="img-ph brand-badge">Logo</div>
+        <div class="img-ph brand-badge">Logo</div>
+        <div class="img-ph brand-badge">Logo</div>
+        <div class="img-ph brand-badge">Logo</div>
+      </div>
+      <div class="trust-right">
+        <div class="trust-rating">Excellent <span class="stars">★★★★★</span></div>
+        <div class="trust-platforms"><span>[★ Trustpilot]</span> | <span>[Google Reviews]</span></div>
+      </div>
+    </div>
+
+    <a href="#form" class="btn btn--center" style="margin-bottom:48px;">Schedule My Free Strategy Session</a>
+
+    <div class="benefit-cards">
+
+      <div class="benefit-card">
+        <div class="benefit-card-top">📅</div>
+        <h3>Spend Efficiently</h3>
+        <p>With a system built for booked calls, every dollar you spend is tied to a qualified call — not a vanity lead.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-card-top">👥</div>
+        <h3>Reach The 97%</h3>
+        <p>Our cold-traffic creative puts your offer in front of new buyers every day — not just the audience you already have.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-card-top">🚀</div>
+        <h3>Cut Cost-Per-Call And Scale Faster</h3>
+        <p>A profitable foundation paired with an aggressive acquisition system: book in months what used to take years.</p>
+      </div>
+
+    </div>
+
+    <a href="#form" class="btn btn--center">Schedule My Free Strategy Session</a>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 13: CASE STUDY RESULTS
+═══════════════════════════════════════ -->
+<section id="case-studies">
+  <div class="container">
+
+    <!-- Case Study 1 -->
+    <div class="case-study-block">
+      <div class="img-ph case-metrics-ph">Meta Ads Manager / booking-calendar screenshot (USE REAL DATA)</div>
+      <h2>FROM [X] TO [Y] BOOKED CALLS A WEEK IN [Z] DAYS.</h2>
+      <div class="case-tag">[Niche] Coach Working With WeScale For [X] Months</div>
+      <div class="summary-heading">Summary:</div>
+      <p class="case-body">
+        We took this [niche] coach from [X] to [Y] qualified calls per week on cold Meta traffic, increasing booked revenue by [Z]% between [month] and [month].
+      </p>
+      <div class="highlights-heading">Highlights:</div>
+      <ul class="arrow-list">
+        <li>[X]+ qualified calls booked every month</li>
+        <li>Cold-traffic funnel booking calls at [$Y] cost-per-call</li>
+        <li>Spend and booked calls increased simultaneously</li>
+      </ul>
+    </div>
+
+    <!-- Case Study 2 -->
+    <div class="case-study-block">
+      <div class="img-ph case-metrics-ph">Meta Ads Manager screenshot — cost-per-call (USE REAL DATA)</div>
+      <h2>[X]% REDUCTION IN COST-PER-BOOKED-CALL AFTER 30 DAYS.</h2>
+      <div class="case-tag">[Niche] Info Brand Working With WeScale For [X] Months</div>
+      <div class="summary-heading">Summary:</div>
+      <p class="case-body">
+        <strong>This [niche] info-product owner was relying entirely on their warm list and DMs.</strong>
+      </p>
+      <p class="case-body">
+        In the first 30 days of working with them, we launched cold-traffic acquisition campaigns and cut their cost-per-booked-call from [$X] to [$Y].
+      </p>
+      <div class="highlights-heading">Highlights:</div>
+      <ul class="arrow-list">
+        <li>[X]% reduction in cost per booked call</li>
+        <li>[Y]% increase in qualified calls</li>
+        <li>Cold traffic became their #1 acquisition channel</li>
+      </ul>
+    </div>
+
+    <!-- Case Study 3 -->
+    <div class="case-study-block">
+      <div class="img-ph case-metrics-ph">Dashboard screenshot — 90-day results (USE REAL DATA)</div>
+      <h2>[X] QUALIFIED CALLS FROM COLD TRAFFIC IN 90 DAYS</h2>
+      <div class="case-tag">[Niche] Coach Working With WeScale For 12 Months</div>
+      <div class="summary-heading">Summary:</div>
+      <p class="case-body">
+        In the last 90 days, we helped this [niche] coach book [X] qualified calls from cold Meta traffic on [$Y] in ad spend.
+      </p>
+      <p class="case-body">
+        The best part: <strong>[X]% of all new clients now come from cold traffic</strong> we acquire — not their warm list.
+      </p>
+      <div class="highlights-heading">Highlights:</div>
+      <ul class="arrow-list">
+        <li>Cost-per-booked-call of [$X] (their offer is [$Y])</li>
+        <li>[X] qualified calls booked from cold acquisition</li>
+        <li>Meta is now their most profitable acquisition channel</li>
+      </ul>
+    </div>
+
+    <!-- Case Study 4 -->
+    <div class="case-study-block">
+      <div class="img-ph case-metrics-ph">Dashboard screenshot — 30-day results (USE REAL DATA)</div>
+      <h2>[X]% MORE BOOKED CALLS ON THE SAME AD SPEND AFTER 30 DAYS.</h2>
+      <div class="case-tag">[Niche] Coach Working With WeScale For 5 Months</div>
+      <div class="summary-heading">Summary:</div>
+      <p class="case-body">
+        <strong>After just 30 days, we increased this [niche] coach's booked calls by [X]% — on the same budget — by fixing the offer and the funnel, not adding spend.</strong>
+      </p>
+      <p class="case-body">
+        Over <strong>[X]% of booked calls now come from new buyers</strong> reached through cold traffic.
+      </p>
+      <div class="highlights-heading">Highlights:</div>
+      <ul class="arrow-list">
+        <li>[X]% more qualified calls on the same spend</li>
+        <li>[Y]% higher show-up rate</li>
+        <li>[Z]% increase in closed revenue from Meta</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 14: CASE STUDIES (DEEP DIVES)
+═══════════════════════════════════════ -->
+<section id="lw-case-studies">
+  <div class="container">
+
+    <div class="lw-logo-large">
+      <span class="brand-mark">
+        <svg class="ws-icon" viewBox="0 0 116 116" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="weScale logo">
+          <defs><linearGradient id="wsg2" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#3DF0A8"/><stop offset="1" stop-color="#13C487"/></linearGradient></defs>
+          <g transform="translate(14,6) skewX(-13)" fill="url(#wsg2)">
+            <rect x="6" y="64" width="13" height="40" rx="1.5"/>
+            <rect x="27" y="44" width="13" height="60" rx="1.5"/>
+            <rect x="48" y="26" width="13" height="78" rx="1.5"/>
+            <rect x="69" y="22" width="14" height="82" rx="1.5"/>
+            <path d="M76 -6 L93 17 L80 17 L80 24 L72 24 L72 17 L59 17 Z"/>
+          </g>
+        </svg>
+        <span class="wm"><span class="we">we</span><span class="scale">Scale</span></span>
+      </span>
+    </div>
+    <h2>Case Studies</h2>
+
+    <div class="lw-case-cards">
+
+      <!-- Honest FBA -->
+      <div class="lw-case-card">
+        <div class="img-ph lw-case-card-img">Honest FBA — Image</div>
+        <div class="lw-case-card-body">
+          <h3>Honest FBA</h3>
+          <p class="lw-sub">A US brand operating at ~$400k/month — the same methodology, applied in the US market.</p>
+          <div class="psr-block">
+            <div class="psr-item">
+              <h4>🤔 Problem</h4>
+              <p>[PLACEHOLDER — what wasn't working before: e.g., acquisition relied on one channel and couldn't scale predictably.]</p>
+            </div>
+            <div class="psr-item">
+              <h4>✅ Solution</h4>
+              <p>We installed the Booked-Call Engine — disruptive creative, a funnel built for cold traffic, and a booking & sales architecture that turns strangers into qualified appointments.</p>
+            </div>
+            <div class="psr-item">
+              <h4>📈 Result</h4>
+              <p>[PLACEHOLDER — outcome: e.g., predictable new-customer acquisition at ~$400k/month and a system that scales.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enzo Sanches -->
+      <div class="lw-case-card">
+        <div class="img-ph lw-case-card-img">Enzo Sanches — Image</div>
+        <div class="lw-case-card-body">
+          <h3>Enzo Sanches</h3>
+          <p class="lw-sub">Postgraduate law exam programs — high-ticket education sold via [webinar / VSL / application].</p>
+          <div class="psr-block">
+            <div class="psr-item">
+              <h4>🤔 Problem</h4>
+              <p>[PLACEHOLDER — relied on organic / launches, couldn't predictably fill a calendar with qualified applicants from cold traffic.]</p>
+            </div>
+            <div class="psr-item">
+              <h4>✅ Solution</h4>
+              <p>We built a cold-traffic Meta funnel into a [webinar/VSL] and application, with a booking system that qualifies and schedules calls automatically.</p>
+            </div>
+            <div class="psr-item">
+              <h4>📈 Result</h4>
+              <p>[PLACEHOLDER — result: e.g., [X] qualified calls / enrollments per month from cold traffic.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Third client -->
+      <div class="lw-case-card">
+        <div class="img-ph lw-case-card-img">[Client] — Image</div>
+        <div class="lw-case-card-body">
+          <h3>[Client]</h3>
+          <p class="lw-sub">[One-line description of the coach/info business and offer.]</p>
+          <div class="psr-block">
+            <div class="psr-item">
+              <h4>🤔 Problem</h4>
+              <p>[PLACEHOLDER]</p>
+            </div>
+            <div class="psr-item">
+              <h4>✅ Solution</h4>
+              <p>[PLACEHOLDER — the WeScale system applied to their offer.]</p>
+            </div>
+            <div class="psr-item">
+              <h4>📈 Result</h4>
+              <p>[PLACEHOLDER — booked-call / revenue result.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 15: BEST CHANNEL
+═══════════════════════════════════════ -->
+<section id="best-channel">
+  <div class="container">
+    <h2>Make Meta Your <span>Most Profitable</span> Way To Book Calls</h2>
+    <p class="section-body">
+      We get cold Meta traffic to book qualified calls at a lower cost than any method our clients have tried before. Here's a real client example:
+    </p>
+    <div class="img-ph channel-comparison-ph">Cost-per-call comparison — Cold Meta (WeScale) vs. [their previous method] (USE REAL DATA)</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 16: TESTIMONIAL — ENZO SANCHES
+═══════════════════════════════════════ -->
+<section id="testimonial-wicked">
+  <div class="container">
+
+    <div class="img-ph video-testimonial-ph">Video Testimonial — Enzo Sanches (or quote card)</div>
+
+    <p class="wicked-quote">
+      "[PLACEHOLDER — Enzo Sanches's written testimonial: e.g., 'WeScale turned our cold Meta traffic into a steady flow of qualified calls for our postgraduate programs. In [X] months we [result], with a clear path to scale.']"
+    </p>
+    <p class="wicked-author"><strong>Enzo Sanches</strong> – Postgraduate Law Programs</p>
+
+    <div style="margin-top:40px; padding-top:40px; border-top:1px solid var(--border);">
+      <div class="trust-split">
+        <div>
+          <div class="trust-logos-row" style="justify-content:flex-start; margin-bottom:10px;">
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+            <div class="img-ph brand-badge">Logo</div>
+          </div>
+          <div class="trusted-count">Trusted by <strong>[#]+</strong> coaches & info brands</div>
+        </div>
+        <div class="trust-right">
+          <div class="trust-rating">Excellent <span class="stars">★★★★★</span></div>
+          <div class="trust-platforms"><span>[★ Trustpilot]</span> | <span>[Google Reviews]</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 17: FAQ
+═══════════════════════════════════════ -->
+<section id="faq">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What is this Strategy Session?
+          <span class="faq-chevron">›</span>
+        </button>
+        <div class="faq-answer">
+          A free 30-minute Zoom call with our founder. We diagnose your Meta ads and booking system, identify exactly what's keeping qualified calls off your calendar, and show you the system we run for our clients. Fill out the form, hit submit, and pick a time on the next page.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What services do you offer?
+          <span class="faq-chevron">›</span>
+        </button>
+        <div class="faq-answer">
+          Done-for-you Meta acquisition for coaches and info-product owners: ad creative, the webinar/VSL + application funnel, and the booking & sales architecture — set up and managed on an ongoing basis. We tell you exactly what to film, what offers to run, and what pages to build, based on what works for high-ticket coaching and info offers.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Who qualifies to work with you?
+          <span class="faq-chevron">›</span>
+        </button>
+        <div class="faq-answer">
+          Coaches, consultants, and info-product owners doing $30k+/month who sell a high-ticket offer via webinar, VSL, or application funnel and want to scale with cold Meta traffic.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          I already run Meta ads — how is this different?
+          <span class="faq-chevron">›</span>
+        </button>
+        <div class="faq-answer">
+          Most coaches optimize for cheap leads and sell to the 3% already in their world. We build a system that acquires new buyers from the other 97% and measures the only number that pays: booked, qualified calls that show up and close.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SECTION 18: FINAL CTA
+═══════════════════════════════════════ -->
+<section id="final-cta">
+  <div class="container" style="text-align:center;">
+    <a href="#form" class="btn btn--lg">Schedule My Free Strategy Session</a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer id="footer">
+  <div class="container">
+    <p class="footer-disclaimer">
+      This site is not a part of the Facebook, Instagram, or Meta website, or Meta Inc. Additionally, this site is NOT endorsed by Meta in any way. FACEBOOK and INSTAGRAM are trademarks of META, Inc.
+    </p>
+    <p class="footer-copy">© All Rights Reserved – WeScale 2026</p>
+  </div>
+</footer>
+
+<script src="https://player.vimeo.com/api/player.js"></script>
+<script>
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+</script>
+
+</body>
+</html>
